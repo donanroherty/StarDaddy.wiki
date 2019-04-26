@@ -5,3 +5,6 @@ This is a work in progress and currently in the early planning phase.  I'm build
 
 You can see the project requirements here:
 [Requirements](https://github.com/donanroherty/Laniakea/wiki/Requirements)
+
+AdobeXD design file can be downloaded from OneDrive here:
+[Design File](https://1drv.ms/u/s!Arcuy-4Tl1Q4laUjFtirvPZLcqeYHg)
