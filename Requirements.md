@@ -110,42 +110,32 @@ The following user stories have been considered and are detailed in the appendix
 * As a user, I want to give feedback to developers
 
 
-## Primary Components
-**App**
-The primary container view.  App is split into 3 primary views; AppBar, SearchPanel and Result Panel.
+## Components
+**App** is primary container view.  App is split into 3 primary views; AppBar, SearchPanel and Result Panel.
 
-**AppBar**
-The AppBar is a toolbar containing top level app components.  It wraps the Settings button, Notifications button and the users GitHub avatar.
+**AppBar** is a toolbar containing top level app components.  It wraps the Settings button, Notifications button and the users GitHub avatar.
 
-**SearchPanel**
-SearchPanel wraps all search and tag management functionality.  Creating and editing tags is handled through the ### TagPalette sub-components.  Searching is handled through the SearchBox sub-component.
+**SearchPanel** wraps all search and tag management functionality.  Creating and editing tags is handled through the ### TagPalette sub-components.  Searching is handled through the SearchBox sub-component.
 
-**ResultPanel**
-This is the largest panel.  It wraps sub-components for displaying search results.  Primary sub-components are ResultToolbar and ResultList.
+**ResultPanel** wraps sub-components for displaying search results.  Primary sub-components are ResultToolbar and ResultList.
 
-**SettingsMenu**
-The settings menu contains all top level application settings.  All administrative task begin here such as handling user authentication and data sync management.
+**SettingsMenu** contains all top level application settings.  All administrative task begin here such as handling user authentication and data sync management.
 
-**SearchBox**
-Handles user input of search terms and tags.  Contains a TextInput element and a TagList component.
-**TagPalette**
-TagPalette is responsible for creating and managing tags.  It consists of a TextInput field to search for tags, a TagList to contain tags and a few buttons to create, edit and delete tags.
+**SearchBox** handles user input of search terms and tags.  Contains a TextInput element and a TagList component.
 
-**TagList**
-The TagList contains a list of tags.  It is reused in a number of places throughout the app.
-Tag
-A small, labeled element used to categorize repos and filter search results.
+**TagPalette** is responsible for creating and managing tags.  It consists of a TextInput field to search for tags, a TagList to contain tags and a few buttons to create, edit and delete tags.
 
-**ResultToolbar**
-Wraps components for displaying result count and switching layout in the ResultList
+**TagList** contains a list of tags.  It is reused in a number of places throughout the app.
 
-**ResultList**
-Primary component for displaying search results.  Largest component on screen.
+**Tag** is small, labeled element used to categorize repos and filter search results.
 
-**UserSetupScreen**
-User setup screen is for setting up the GitHub user account to track stars for.  This is also the entry point for authenticating with GitHub.
+**ResultToolbar** wraps components for displaying result count and switching layout in the ResultList
 
-**GistSetupPanel**
+**ResultList** is the primary component for displaying search results.  Largest component on screen.
+
+**UserAuthModal** is where the user specifies a GitHub account to work with.  This is also the entry point for authenticating with GitHub.
+
+**GistSetupModal**
 This window provides a dialog for users to setup Gists for backup and syncing data.
 
 ## Design
@@ -158,11 +148,16 @@ Laniakea should be visually appealing, giving a sense of competence at a single 
 
 **Mobile**
 ![enter image description here](https://jymaja.db.files.1drv.com/y4mimLhGfbaqugxfeOJFp09WY8ufenUvwEqM2zbxO5dC35AvCZAkJrLn5AP04-wIZK7XO5JhH0ubJ83zpwndPPn2rlySBgvpEbmqOXqupQ8RvO9bhZZz_GFZrMEyX1R0I3zwum6EjUL14oDMGwWceWNj8uqluExo0r2iDvmwqhvCE1Ike8SsxhfDH76ckRvRSSRLXBROsFihVwpJgky3oKucQ?width=360&height=640&cropmode=none)
-**Authentication**
+
+**UserAuthModal**
 ![enter image description here](https://mkjj3a.db.files.1drv.com/y4m4kwzLBPt8hj051wy-pYaVtC4inUjaTPm2h1NprpseMA_KexRmxLvfovFd2Stft3zq51Cm5m6yZxsk4xb4W08liOdEdMt91dIBWEFkgeCE08RwSq7q0p2WNGmR8nZZNIFNju0ZLao4S6W8XyU_K8fTLzEdzp1e8VbcKLPJlWGbrm6LjU_0Lg2l9mt9WGkRJ7mfo3tem2AH8BZ-2q2YpH2QA?width=635&height=449&cropmode=none)
+
+**GistSetupModal**
 ![enter image description here](https://ihtzgq.db.files.1drv.com/y4m_anHb67bhATC0c3POiZDT_qKuXHPoJdpHaft6IIPr4C2kXeh9HpIyuatGQnoqfvgaIXtrMXtLATDns41byd18cSR3jyEAwmKmAKNqXzL9SNl2YuUgrX8AfJ_9DM-9Hf4A3Yc0d86BYA00WUKAmfodFAhaaL9VFmGarjAoihfa1VUpt3RCzz_3yW1oq9Yi9HLgh3_p4yWU1_1v83UP5tY0Q?width=635&height=659&cropmode=none)
+
 **Settings Menu**
 ![enter image description here](https://aqbaxa.db.files.1drv.com/y4miVjmlPtrUYzQJEAEYsxtkmGJB16btjHmm7gQY6mHgy270bQC_K2naunyOyhdsqdFQHEZMxnce9SIYbO5q9-vbwDqkOaZbQGdJxb9I9WDy2c1LwIBeTltY49CePVtexzcWPJC6jr-HgJjmLHvLo8DdL7n-1_H4C3VSab8lBhep9a6A78eO1so0f10MIhUC9lV5Ap4r-FtGl-yoeBGR4YrnQ?width=539&height=396&cropmode=none)
+
 **Menu**
 ![enter image description here](https://x0rt9a.db.files.1drv.com/y4mkz9HAB3_tkNaAsBeB5pjDTWWExbiL2UKvfHgE6aOIgxcHU1Y4uOzzyVFvvz2cgkqy1eRGDM3v7jtYHdnYdeyLRalzaUN6qcyM9IJvnJJYM-3yQ6t7In-UBWXRXIZLC8Jl9LUgVlPfPz4vtKeGafu5m-3UxQ4FqxFiYtLwHq8D1lVY_bw-E131C_q9YdcIBmQiZDXHribuLuPWyw2KFKvMA?width=435&height=244&cropmode=none)
 
