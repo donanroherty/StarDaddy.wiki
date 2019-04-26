@@ -38,7 +38,8 @@ Laniakea should enhance the existing GitHub stars feature by adding more control
 * Trustworthy installation and authentication
 * Clear and useful onboarding
 * Stable and performant feature set
-* Developer goals
+
+## Developer goals
 * User focused and well documented design process
 * Well planned and disciplined project management
 * Clean, readable, testable and well documented code
