@@ -1,21 +1,27 @@
 # Laniakea Requirements
 
 “All your stars in one place”
-[Overview](https://github.com/donanroherty/Laniakea/wiki/Requirements#overview)
-[Who is it for?](https://github.com/donanroherty/Laniakea/wiki/Requirements#who-is-it-for)
-[Why build it?](https://github.com/donanroherty/Laniakea/wiki/Requirements#why-build-it)
-[What is it?](https://github.com/donanroherty/Laniakea/wiki/Requirements#what-is-it)
-[Project Goals](https://github.com/donanroherty/Laniakea/wiki/Requirements#project-goals)
-[Stakeholder Requirements](https://github.com/donanroherty/Laniakea/wiki/Requirements#stakeholder-requirments)
-[Success Criteria](https://github.com/donanroherty/Laniakea/wiki/Requirements#success-criteria)
-[Minimum Viable Product](https://github.com/donanroherty/Laniakea/wiki/Requirements#minimum-viable-product)
-[User Types](https://github.com/donanroherty/Laniakea/wiki/Requirements#user-types)
-[User Task Flows](https://github.com/donanroherty/Laniakea/wiki/Requirements#user-task-flows)
-[User Stories](https://github.com/donanroherty/Laniakea/wiki/Requirements#user-stories)
-[Components](https://github.com/donanroherty/Laniakea/wiki/Requirements#components)
-[Mockups](https://github.com/donanroherty/Laniakea/wiki/Requirements#mockups)
-[Tech Stack](https://github.com/donanroherty/Laniakea/wiki/Requirements#tech-stack)
-[Appendix](https://github.com/donanroherty/Laniakea/wiki/Requirements#appendix)
+
+| | | |
+|-|-|-|
+|__Bold Key__| Value1 |
+| Normal Key | Value2 |
+
+1. [Overview](https://github.com/donanroherty/Laniakea/wiki/Requirements#overview)
+1. [Who is it for?](https://github.com/donanroherty/Laniakea/wiki/Requirements#who-is-it-for)
+1. [Why build it?](https://github.com/donanroherty/Laniakea/wiki/Requirements#why-build-it)
+1. [What is it?](https://github.com/donanroherty/Laniakea/wiki/Requirements#what-is-it)
+1. [Project Goals](https://github.com/donanroherty/Laniakea/wiki/Requirements#project-goals)
+1. [Stakeholder Requirements](https://github.com/donanroherty/Laniakea/wiki/Requirements#stakeholder-requirments)
+1. [Success Criteria](https://github.com/donanroherty/Laniakea/wiki/Requirements#success-criteria)
+1. [Minimum Viable Product](https://github.com/donanroherty/Laniakea/wiki/Requirements#minimum-viable-product)
+1. [User Types](https://github.com/donanroherty/Laniakea/wiki/Requirements#user-types)
+1. [User Task Flows](https://github.com/donanroherty/Laniakea/wiki/Requirements#user-task-flows)
+1. [User Stories](https://github.com/donanroherty/Laniakea/wiki/Requirements#user-stories)
+1. [Components](https://github.com/donanroherty/Laniakea/wiki/Requirements#components)
+1. [Mockups](https://github.com/donanroherty/Laniakea/wiki/Requirements#mockups)
+1. [Tech Stack](https://github.com/donanroherty/Laniakea/wiki/Requirements#tech-stack)
+1. [Appendix](https://github.com/donanroherty/Laniakea/wiki/Requirements#appendix)
 
 
 
