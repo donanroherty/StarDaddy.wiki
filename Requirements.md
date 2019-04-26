@@ -1,12 +1,27 @@
 # Laniakea Requirements
 
 “All your stars in one place”
-
+[Overview](https://github.com/donanroherty/Laniakea/wiki/Requirements#overview)
+Overview
+Who is it for?
+Why build it?
+What is it?
+Project Goals
+Stakeholder Requirements
+Success Criteria
+Minimum Viable Product
+User Types
+User Task Flows
+User Stories
+Components
+Mockups
+Tech Stack
+Appendix
 
 ## Overview
 Laniakea is an application for categorization and re-discovery of starred GitHub repositories.  It aims to improve on GitHubs existing starred repository system by allowing users to tag repos with labels that make sense to them and the use these labels to filter their stars down to that one perfect repo when they need it.
 
-## Who is it for
+## Who is it for?
 Laniakea is for active GitHub users with a large number of starred repositories and are frustrated by the lack of organizational tools provided in the standard GitHub interface.  Laniakea can be used by developers with a Basic or Pro account.
 
 ## Why build it?
@@ -39,7 +54,7 @@ Laniakea should enhance the existing GitHub stars feature by adding more control
 * Clear and useful onboarding
 * Stable and performant feature set
 
-## Developer goals
+### Developer goals
 * User focused and well documented design process
 * Well planned and disciplined project management
 * Clean, readable, testable and well documented code
@@ -68,6 +83,7 @@ Minimum Viable Product will consist of core functionality using browser local st
 * There will be no notifications
 * App will be compatible with Firefox only
 * App will have limited responsiveness with a focus on wider screen widths
+
 ## Privacy
 Presenting a trustworthy stance is important for an app which requests access to a developers GitHub account.  To facilitate building trust, the following steps will be considered.
 * Allow limited app usage without authenticating
