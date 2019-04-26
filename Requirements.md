@@ -1,8 +1,5 @@
 # Laniakea Requirements
 
-“All your stars in one place”
-
-
 1. [Overview](https://github.com/donanroherty/Laniakea/wiki/Requirements#overview)
 2. [Who is it for?](https://github.com/donanroherty/Laniakea/wiki/Requirements#who-is-it-for)
 3. [Why build it?](https://github.com/donanroherty/Laniakea/wiki/Requirements#why-build-it)
@@ -20,6 +17,8 @@
 15. [Appendix](https://github.com/donanroherty/Laniakea/wiki/Requirements#appendix)
 
 ## Overview
+“All your stars in one place”
+
 Laniakea is an application for categorization and re-discovery of starred GitHub repositories.  It aims to improve on GitHubs existing starred repository system by allowing users to tag repos with labels that make sense to them and the use these labels to filter their stars down to that one perfect repo when they need it.
 
 ## Who is it for?
