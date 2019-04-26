@@ -144,26 +144,34 @@ Laniakea should be visually appealing, giving a sense of competence at a single 
 
 ## Mockups
 **Desktop**
+
 ![enter image description here](https://yrkvlw.db.files.1drv.com/y4mbXnO_jmJFPVbzeTbyUUT6ozfWsF9LSTDoYcBNisH2YegXOBPhUC1w-yBnxb5pUKTm41NFBD9aqM856lxtWmqWsvYkWVap27uJhBcCoUARdQRLRbW4zxNXLof2m-Z6PHbGF3GgaugANGdUgDFNIRmGfXQ13g5ep_CXQtzvIlBDuaF-8h6YtJyGmduZCyFMqt5ZYdo-v7w874mQWLTs7EAXw?width=1366&height=768&cropmode=none)
 
 **Mobile**
+
 ![enter image description here](https://jymaja.db.files.1drv.com/y4mimLhGfbaqugxfeOJFp09WY8ufenUvwEqM2zbxO5dC35AvCZAkJrLn5AP04-wIZK7XO5JhH0ubJ83zpwndPPn2rlySBgvpEbmqOXqupQ8RvO9bhZZz_GFZrMEyX1R0I3zwum6EjUL14oDMGwWceWNj8uqluExo0r2iDvmwqhvCE1Ike8SsxhfDH76ckRvRSSRLXBROsFihVwpJgky3oKucQ?width=360&height=640&cropmode=none)
 
 **UserAuthModal**
+
 ![enter image description here](https://mkjj3a.db.files.1drv.com/y4m4kwzLBPt8hj051wy-pYaVtC4inUjaTPm2h1NprpseMA_KexRmxLvfovFd2Stft3zq51Cm5m6yZxsk4xb4W08liOdEdMt91dIBWEFkgeCE08RwSq7q0p2WNGmR8nZZNIFNju0ZLao4S6W8XyU_K8fTLzEdzp1e8VbcKLPJlWGbrm6LjU_0Lg2l9mt9WGkRJ7mfo3tem2AH8BZ-2q2YpH2QA?width=635&height=449&cropmode=none)
 
 **GistSetupModal**
+
 ![enter image description here](https://ihtzgq.db.files.1drv.com/y4m_anHb67bhATC0c3POiZDT_qKuXHPoJdpHaft6IIPr4C2kXeh9HpIyuatGQnoqfvgaIXtrMXtLATDns41byd18cSR3jyEAwmKmAKNqXzL9SNl2YuUgrX8AfJ_9DM-9Hf4A3Yc0d86BYA00WUKAmfodFAhaaL9VFmGarjAoihfa1VUpt3RCzz_3yW1oq9Yi9HLgh3_p4yWU1_1v83UP5tY0Q?width=635&height=659&cropmode=none)
 
 **Settings Menu**
+
 ![enter image description here](https://aqbaxa.db.files.1drv.com/y4miVjmlPtrUYzQJEAEYsxtkmGJB16btjHmm7gQY6mHgy270bQC_K2naunyOyhdsqdFQHEZMxnce9SIYbO5q9-vbwDqkOaZbQGdJxb9I9WDy2c1LwIBeTltY49CePVtexzcWPJC6jr-HgJjmLHvLo8DdL7n-1_H4C3VSab8lBhep9a6A78eO1so0f10MIhUC9lV5Ap4r-FtGl-yoeBGR4YrnQ?width=539&height=396&cropmode=none)
 
 **Menu**
+
 ![enter image description here](https://x0rt9a.db.files.1drv.com/y4mkz9HAB3_tkNaAsBeB5pjDTWWExbiL2UKvfHgE6aOIgxcHU1Y4uOzzyVFvvz2cgkqy1eRGDM3v7jtYHdnYdeyLRalzaUN6qcyM9IJvnJJYM-3yQ6t7In-UBWXRXIZLC8Jl9LUgVlPfPz4vtKeGafu5m-3UxQ4FqxFiYtLwHq8D1lVY_bw-E131C_q9YdcIBmQiZDXHribuLuPWyw2KFKvMA?width=435&height=244&cropmode=none)
 
 ## Tech Stack
 
-|**Platforms**  | Chromium browsers (Chrome, Firefox) |
+|  |  |
+| ------------- | ------------- |
+| **Platforms**  | Chromium browsers (Chrome, Firefox) |
 | **Distribution** | Firefox AddOns, Chrome Web Store |
 | **Languages** | JavaScript, HTML, CSS |
 | **Libraries** | ReactJS, Jest, react-testing-library, styled-components |
