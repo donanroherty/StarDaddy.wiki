@@ -8,7 +8,7 @@
 3. [Why build it?](https://github.com/donanroherty/Laniakea/wiki/Requirements#why-build-it)
 4. [What is it?](https://github.com/donanroherty/Laniakea/wiki/Requirements#what-is-it)
 5. [Project Goals](https://github.com/donanroherty/Laniakea/wiki/Requirements#project-goals)
-6. [Stakeholder Requirements](https://github.com/donanroherty/Laniakea/wiki/Requirements#stakeholder-requirments)
+6. [Stakeholder Requirements](https://github.com/donanroherty/Laniakea/wiki/Requirements#stakeholder-requirements)
 7. [Success Criteria](https://github.com/donanroherty/Laniakea/wiki/Requirements#success-criteria)
 8. [Minimum Viable Product](https://github.com/donanroherty/Laniakea/wiki/Requirements#minimum-viable-product)
 9. [User Types](https://github.com/donanroherty/Laniakea/wiki/Requirements#user-types)
