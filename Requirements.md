@@ -290,45 +290,46 @@ Full repo access allows users to include their own private repos in  search resu
 **As a user, I want to give feedback to developers**
 * The app will have a feedback form where users can report bugs and leave feedback for the developer
 * The app will have a link to the store page so users can up-vote
-Users can leave feedback in GitHub issues
+* Users can leave feedback in GitHub issues
  
 
 ## User Flows
 **Setup account from UserSetup window (unauthorized user)**
-User enters their GitHub username when requested in UserSetup window
-User presses enter and begins to explore the apps functionality
+* User enters their GitHub username when requested in UserSetup window
+* User presses enter and begins to explore the apps functionality
 
 **Setup account from UserSetup window (authorized user)**
-User presses Login With GitHub
-User proceeds to login to GitHub at the provided prompt
-User returns to the app and begins to explore the apps functionality
+* User presses Login With GitHub
+* User proceeds to login to GitHub at the provided prompt
+* User returns to the app and begins to explore the apps functionality
 
 **Change account setup**
-User clicks on Settings button
-User selects Account Setup
-Goto: Setup account from UserSetup window
+* User clicks on Settings button
+* User selects Account Setup
+* Goto: Setup account from UserSetup window
 
 **Search for a repo by name**
-User clicks SearchBox in the SearchPanel to focus it
-User begins typing search term
-User views search results in the ResultsPanel
+* User clicks SearchBox in the SearchPanel to focus it
+* User begins typing search term
+* User views search results in the ResultsPanel
 
 **Search for a repo by tag**
-User moves mouse to TagPalette
-User drags a tag from the TagPalette into the SearchBox.
-User views search results in the ResultsPanel
+* User moves mouse to TagPalette
+* User drags a tag from the TagPalette into the SearchBox.
+* User views search results in the ResultsPanel
 
 **Remove a tag or search term from search box**
-User moves mouse to SearchBox
-User clicks a Tag to remove it
-#### **Create a new tag**
-User clicks the new tag Button in TagPalette
-User enters a name for the new tag
+* User moves mouse to SearchBox
+* User clicks a Tag to remove it
+
+**Create a new tag**
+* User clicks the new tag Button in TagPalette
+* User enters a name for the new tag
 
 **Delete a tag**
-User clicks the delete Button in TagPalette to activate delete mode
-User clicks a tag to delete it
-User confirms deletion in confirmation window
+* User clicks the delete Button in TagPalette to activate delete mode
+* User clicks a tag to delete it
+* User confirms deletion in confirmation window
 
 **Add a tag to a repo**
 * Path A
@@ -339,51 +340,53 @@ User confirms deletion in confirmation window
     * User clicks tag to add it to the repo
 
 **Remove a tag from a repo**
-User mouses over a tag on a repo to highlight it’s close button
-User clicks a tag to remove it from a repo
+* User mouses over a tag on a repo to highlight it’s close button
+* User clicks a tag to remove it from a repo
 
 **Un-star a repo**
-User clicks star on repo
-User confirms action in confirmation window
+* User clicks star on repo
+* User confirms action in confirmation window
 
 **Change result layout**
-Use clicks LayoutToggle to switch layout
+* Use clicks LayoutToggle to switch layout
 
 **Filter results by star count**
-User clicks filters menu in ResultsToolbar
-User selects star count as desired filter method
+* User clicks filters menu in ResultsToolbar
+* User selects star count as desired filter method
 
 **Create new Gist for settings sync**
-User clicks settings menu button
-User clicks Manage Settings Sync to display Gist setup screen
-User clicks Create New Gist
-User enters desired Gist ID when prompted
-User confirms action
+* User clicks settings menu button
+* User clicks Manage Settings Sync to display Gist setup screen
+* User clicks Create New Gist
+* User enters desired Gist ID when prompted
+* User confirms action
 
 **Set Gist ID for settings sync**
-User clicks settings menu button
-User clicks Manage Settings Sync to display Gist setup screen
-User clicks Use Existing Gist
-User enters desired Gist ID when prompted
-User confirms action
+* User clicks settings menu button
+* User clicks Manage Settings Sync to display Gist setup screen
+* User clicks Use Existing Gist
+* User enters desired Gist ID when prompted
+* User confirms action
+
 **Include private repos in results**
-User clicks settings menu button
-User clicks Include Private Repos In Results menu item to activate
+* User clicks settings menu button
+* User clicks Include Private Repos In Results menu item to activate
+
 **Share usage information**
-User clicks settings menu button
-User clicks Share Usage Information menu item to activate
+* User clicks settings menu button
+* User clicks Share Usage Information menu item to activate
 
 **View information about the app and author**
-User clicks settings menu button
-User clicks Include About menu item to open about window
+* User clicks settings menu button
+* User clicks Include About menu item to open about window
 
 **Leave bug report, feature request or feedback**
-User clicks settings menu button
-User clicks Include Feedback menu item to open feedback window
-User selects between
-Bug report
-User is forwarded to GitHub issues
-Feature request
-User is forwarded to GitHub issues
-Leave feedback on store page
-User is forwarded to store page
+* User clicks settings menu button
+* User clicks Include Feedback menu item to open feedback window
+* User selects between
+    * Bug report
+* User is forwarded to GitHub issues
+    * Feature request
+* User is forwarded to GitHub issues
+    * Leave feedback on store page
+* User is forwarded to store page
