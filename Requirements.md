@@ -154,9 +154,7 @@ Laniakea should be visually appealing, giving a sense of competence at a single 
 
 ## Mockups
 **Desktop**
-![enter image description here](https://yrkvlw.db.files.1drv.com/y4md-X3YstCzZLSJbbQN4YVFuqQfACGiixf0YuAI-P1DqA5f5oqge6qFkgsFXzFrMht362CceMl0WkSXkR1Z85GiO8gAcIWCb-ueA3XHn9CHel1hmmktw0ceoXbnP1RP6XVIFBEAWXP7dLaZenT_bGgqZFMZk5jSDazNZdLSCo7bd_MwNiltjJGUmSFYd8rrNO-zq-M86W2Ky1rKgdCeNnfqw?width=1366&height=768&cropmode=none)
-
-![enter image description here](https://lndfuq.db.files.1drv.com/y4mF-v-I_OTFpy0YX-nN0dTNIJKRr-rxYXxFC1kQaF3iq4jiFjsUpxl4O3dqSgpwiSqGU0RpAul0IxbAcVNtIaDDpVfRKPm8sJrV1bq2e4YwCuFMQmvjZvewd4Tn9xnWs8fShxzSjA8dJq17b6uJhlRcDjEmAzvcXShdNEzebguHNsAPGlDNiund9AG5Lw2alkasxz2Sm_wOTLFPO6QLtlong?width=875&height=525&cropmode=none)
+![enter image description here](https://yrkvlw.db.files.1drv.com/y4mbXnO_jmJFPVbzeTbyUUT6ozfWsF9LSTDoYcBNisH2YegXOBPhUC1w-yBnxb5pUKTm41NFBD9aqM856lxtWmqWsvYkWVap27uJhBcCoUARdQRLRbW4zxNXLof2m-Z6PHbGF3GgaugANGdUgDFNIRmGfXQ13g5ep_CXQtzvIlBDuaF-8h6YtJyGmduZCyFMqt5ZYdo-v7w874mQWLTs7EAXw?width=1366&height=768&cropmode=none)
 
 **Mobile**
 ![enter image description here](https://jymaja.db.files.1drv.com/y4mimLhGfbaqugxfeOJFp09WY8ufenUvwEqM2zbxO5dC35AvCZAkJrLn5AP04-wIZK7XO5JhH0ubJ83zpwndPPn2rlySBgvpEbmqOXqupQ8RvO9bhZZz_GFZrMEyX1R0I3zwum6EjUL14oDMGwWceWNj8uqluExo0r2iDvmwqhvCE1Ike8SsxhfDH76ckRvRSSRLXBROsFihVwpJgky3oKucQ?width=360&height=640&cropmode=none)
