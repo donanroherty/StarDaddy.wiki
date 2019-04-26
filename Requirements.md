@@ -162,39 +162,16 @@ Laniakea should be visually appealing, giving a sense of competence at a single 
 ![enter image description here](https://x0rt9a.db.files.1drv.com/y4mkz9HAB3_tkNaAsBeB5pjDTWWExbiL2UKvfHgE6aOIgxcHU1Y4uOzzyVFvvz2cgkqy1eRGDM3v7jtYHdnYdeyLRalzaUN6qcyM9IJvnJJYM-3yQ6t7In-UBWXRXIZLC8Jl9LUgVlPfPz4vtKeGafu5m-3UxQ4FqxFiYtLwHq8D1lVY_bw-E131C_q9YdcIBmQiZDXHribuLuPWyw2KFKvMA?width=435&height=244&cropmode=none)
 
 ## Tech Stack
-**Platforms**
-Chromium browsers (Chrome, Firefox)
 
-**Distribution**
-Firefox AddOns
-Chrome Web Store
-
-**Languages**
-JavaScript
-HTML
-CSS
-
-**Libraries**
-ReactJS
-Jest
-react-testing-library
-styled-components
-
-**Remote APIs**
-GitHub API
-
-**Source control**
-GitHub
-
-**Project Management**
-GitHub Projects
-
-**Documentation**
-Google Docs
-GitHub
-
-**IDE**
-VSCode
+|**Platforms**  | Chromium browsers (Chrome, Firefox) |
+| **Distribution** | Firefox AddOns, Chrome Web Store |
+| **Languages** | JavaScript, HTML, CSS |
+| **Libraries** | ReactJS, Jest, react-testing-library, styled-components |
+| **Remote APIs** | GitHub API |
+| **Source control** | GitHub |
+| **Project Management** | GitHub Projects |
+| **Documentation** | GitHub Wiki |
+| **Community Engagement** | GitHub Issues, Store user review pages |
 
 ## GitHub API
 
