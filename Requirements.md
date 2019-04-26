@@ -31,8 +31,8 @@ Laniakea is for active GitHub users with a large number of starred repositories 
 * It’s a good project to dig deeper into UX and Design
 * Improve my project management workflow
 
-## What is it?
-Detailed Description
+# What is it?
+## Detailed Description
 Laniakea is named after our galactic supercluster and is Hawaiian for ‘Immeasurable Heaven’.
 It seems like an apt name for something resulting from too many stars.
 
@@ -42,8 +42,10 @@ Laniakea seeks to offer tools for categorizing repositories so users can find th
 Users can take those same tags and stack them in a search box to filter out projects in real time.
 
 This is a small but impactful addition to a developers toolkit and there is room to expand the application further as a primary tool for sorting repositories and improving re-discoverability.
+
 **The downside...**
-Users will have to manually add these tags.  Laniakea will automatically add the detected language as a tag but the rest is up to the user.  This is the price of the customizability offered by Laniakea.  We will however seek to ease this burden by notifying users of starred repos without any tags.  Also planned is automatic suggestions of tags for repos based on user activity.  Laniakea will try to encourage sanitation of existing stars while promoting immediate tagging of new stars.
+
+Users will have to manually add these tags.  Laniakea will automatically add the detected language as a tag but the rest is up to the user.  This is the price of the customizability offered by Laniakea.  We will however seek to ease this burden by notifying users of starred repos without any tags.  Automatic tag suggestions for repos based on user activity is under consideration for a future release.  Laniakea will try to encourage sanitation of existing stars while promoting immediate tagging of new stars with notifications.
 
 ## Project Goals
 Laniakea should enhance the existing GitHub stars feature by adding more control and ease of access.  Laniakea should feature:
