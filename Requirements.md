@@ -85,6 +85,7 @@ Minimum Viable Product will consist of core functionality using browser local st
 * There will be no notifications
 * App will be compatible with Firefox only
 * App will have limited responsiveness with a focus on wider screen widths
+* No drag and drop functionality for tags
 
 ## Privacy
 Presenting a trustworthy stance is important for an app which requests access to a developers GitHub account.  To facilitate building trust, the following steps will be considered.
