@@ -8,13 +8,11 @@
 6. [Stakeholder Requirements](https://github.com/donanroherty/Laniakea/wiki/Requirements#stakeholder-requirements)
 7. [Success Criteria](https://github.com/donanroherty/Laniakea/wiki/Requirements#success-criteria)
 8. [Minimum Viable Product](https://github.com/donanroherty/Laniakea/wiki/Requirements#minimum-viable-product)
-9. [User Types](https://github.com/donanroherty/Laniakea/wiki/Requirements#user-types)
-10. [User Task Flows](https://github.com/donanroherty/Laniakea/wiki/Requirements#user-task-flows)
+9. [User Types](https://github.com/donanroherty/Laniakea/wiki/Requirements#user-types) 
 11. [User Stories](https://github.com/donanroherty/Laniakea/wiki/Requirements#user-stories)
 12. [Components](https://github.com/donanroherty/Laniakea/wiki/Requirements#components)
 13. [Mockups](https://github.com/donanroherty/Laniakea/wiki/Requirements#mockups)
 14. [Tech Stack](https://github.com/donanroherty/Laniakea/wiki/Requirements#tech-stack)
-15. [Appendix](https://github.com/donanroherty/Laniakea/wiki/Requirements#appendix)
 
 ## Overview
 “All your stars in one place”
@@ -103,9 +101,6 @@ A user who has not authorized the app with GitHub and thus has limited functiona
 
 **Authorized User**
 A user who has authorized the app with their GitHub account and has unrestricted functionality available.
-
-## User Task Flows
-User task flows are detailed in the appendix
 
 ## User Stories
 User stories can be found on their own wiki page [here](https://github.com/donanroherty/Laniakea/wiki/User-Stories)
@@ -198,182 +193,3 @@ Gist access allows users to save Laniakea settings to a gist, enabling users to 
 
 **Repo - optional**
 Full repo access allows users to include their own private repos in  search results 
-
-# Appendix
-
-## User Stories
-
-**As a user I want a stable and bug free app**
-* App is built using a well-established and stable framework
-* App uses unit and integration tests to validate features
-* App user browser cross-compatible styling and features
-
-**As a user, I want to easily access my starred repositories**
-* App is deployed as a browser extension for both Firefox and Chrome
-* App loads in a new window on button click and immediately loads repo data
-* App can be deployed as a Progressive Web App or Electron app for native experience cross platform
-
-**As a new user, I want to start using the app without authenticating, so I can decide if the app is useful to me**
-* App only requires login to use certain features
-
-**As a GitHub user, I want to securely manage access to my account**
-* Accounts are authenticated with a GitHub Personal Access Token with minimal permissions
-
-**As a user I want to confirm that I am authenticated for the correct GitHub account**
-* App displays user profile image
-* App displays username in the settings panel
-
-**As a user, I want to quickly jump to my GitHub profile**
-* Clicking the user profile image will open their GitHub profile in a new page
-
-**As a user, I want to browse starred repos**
-* The app will fetch a list of the users starred repos
-
-**As a user, I want to add custom tags to repos**
-* The user can create tags with any name and add them to repos
-* The user can add as many tags as they want to a repo
-
-**As a user, I want to list and reuse previously created tags**
-* User created tags are added to a list for reuse
-* Users can filter the tag list by search term
-
-**As a user, I want to edit existing tags**
-* Users can change the name of an existing tag. 
-* Changing a tags name will update the tag on all applicable repos
-* Users can set tag colors
-
-**As a user, I want some sensible default tags when I first start using the app**
-* App will use GitHub's existing detected languages as default tags, giving the user a good base for filtering their repos
-
-**As a user, I want to filter repos by search term**
-* Users can use any search term to filter repos
-* Search terms can be comma separated
-* Search terms with spaces will be first matched as a sentence, then as individual words
-* If a typed search term matches a tag, the tag will be substituted for the search term
-
-**As a user, I want to filter my repos by tag**
-* Users can add tags to the search box to refine result
-
-**As a user, I want flexible result filtering, so my search terms do not need to be perfect**
-* The app can filter and arrange results by exact match with all entered search terms matched some search terms
-
-**As a user I want feedback on my repo tag maintenance so I can better configure tags to work with my repos**
-* The app allows users to filter repos with few tags so they can spend a moment categorizing them
-* The app allows users to filter new repos that they have never tagged before
-
-**As a user, I want to speed up the time it takes to tag my repos**
-* The app can search a database for tags other users applied to a given repo
-* Users can choose to anonymously share which tags they added to which repos
-
-**As a user, I want to backup/restore my app settings**
-* Sync settings with Gist
-* User can specify a Gist id to sync with or create a new Gist
-
-**As a user, I want to know about updates to the app**
-* The app contains a change log outlining changes and version updates
-* The change log will have a notification icon when updated
-* The app will have a link to its repository so users can track commits
-
-**As a user, I want to give feedback to developers**
-* The app will have a feedback form where users can report bugs and leave feedback for the developer
-* The app will have a link to the store page so users can up-vote
-* Users can leave feedback in GitHub issues
- 
-
-## User Flows
-**Setup account from UserSetup window (unauthorized user)**
-* User enters their GitHub username when requested in UserSetup window
-* User presses enter and begins to explore the apps functionality
-
-**Setup account from UserSetup window (authorized user)**
-* User presses Login With GitHub
-* User proceeds to login to GitHub at the provided prompt
-* User returns to the app and begins to explore the apps functionality
-
-**Change account setup**
-* User clicks on Settings button
-* User selects Account Setup
-* Goto: Setup account from UserSetup window
-
-**Search for a repo by name**
-* User clicks SearchBox in the SearchPanel to focus it
-* User begins typing search term
-* User views search results in the ResultsPanel
-
-**Search for a repo by tag**
-* User moves mouse to TagPalette
-* User drags a tag from the TagPalette into the SearchBox.
-* User views search results in the ResultsPanel
-
-**Remove a tag or search term from search box**
-* User moves mouse to SearchBox
-* User clicks a Tag to remove it
-
-**Create a new tag**
-* User clicks the new tag Button in TagPalette
-* User enters a name for the new tag
-
-**Delete a tag**
-* User clicks the delete Button in TagPalette to activate delete mode
-* User clicks a tag to delete it
-* User confirms deletion in confirmation window
-
-**Add a tag to a repo**
-* Path A
-    * User drags a tag from TagPalette onto a repo
-* Path B
-    * User clicks + Button on a repo to highlight tag palette
-    * User begins typing tag name to filter tag list
-    * User clicks tag to add it to the repo
-
-**Remove a tag from a repo**
-* User mouses over a tag on a repo to highlight it’s close button
-* User clicks a tag to remove it from a repo
-
-**Un-star a repo**
-* User clicks star on repo
-* User confirms action in confirmation window
-
-**Change result layout**
-* Use clicks LayoutToggle to switch layout
-
-**Filter results by star count**
-* User clicks filters menu in ResultsToolbar
-* User selects star count as desired filter method
-
-**Create new Gist for settings sync**
-* User clicks settings menu button
-* User clicks Manage Settings Sync to display Gist setup screen
-* User clicks Create New Gist
-* User enters desired Gist ID when prompted
-* User confirms action
-
-**Set Gist ID for settings sync**
-* User clicks settings menu button
-* User clicks Manage Settings Sync to display Gist setup screen
-* User clicks Use Existing Gist
-* User enters desired Gist ID when prompted
-* User confirms action
-
-**Include private repos in results**
-* User clicks settings menu button
-* User clicks Include Private Repos In Results menu item to activate
-
-**Share usage information**
-* User clicks settings menu button
-* User clicks Share Usage Information menu item to activate
-
-**View information about the app and author**
-* User clicks settings menu button
-* User clicks Include About menu item to open about window
-
-**Leave bug report, feature request or feedback**
-* User clicks settings menu button
-* User clicks Include Feedback menu item to open feedback window
-* User selects between
-    * Bug report
-* User is forwarded to GitHub issues
-    * Feature request
-* User is forwarded to GitHub issues
-    * Leave feedback on store page
-* User is forwarded to store page
