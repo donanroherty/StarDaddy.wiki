@@ -1,7 +1,7 @@
 | User Type | Description |
 |--|--|
 | **User** | Any user, authenticated or not |
-| **Authorized User** | A user who has authorized the app with their GitHub account and has unrestricted functionality available |
+| **Authenticated User** | A user who has authorized the app with their GitHub account and has unrestricted functionality available |
 | **Developer** | The application developer |
 
 
@@ -52,7 +52,7 @@
 -   As a user, I want feedback when the app is working asynchronously, so I know the app has not crashed when it's busy
 -   As a user, I want to learn more about the developer and the project
 
-## Authorized User
+## Authenticated User
 
 -   As an authenticated user, I want to know what permissions are need and why, so I can feel safe allowing access to my account
 -   As an authenticated user, I want to select what permissions I want to give, so I can limit access to my account
