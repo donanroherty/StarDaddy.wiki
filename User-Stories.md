@@ -54,14 +54,15 @@
 |As an authenticated user, I want to include private repos in my search results|
 |As an authenticated user, I want to quickly un-star repos, so I can remove repos I am no longer interested in|
 ||
-|**Feedback**|
+|**Feedback and support**|
 |As a user, I want to learn more about the developer and the project|
 |As a user, I want to report bugs to the developer|
 |As a user, I want to make feature requests for the developer|
 |As a user, I want to rate the app, so other users know that I like/dislike it|
 |As a user, I want to support development of the project monetarily|
 ||
-|**Developer and support**|
+|**Developer**|
+|As a developer, I want an initial tech stack set up, so I can begin development|
 |As a developer, I want to gracefully handle changes in user permissions outside the application, so I can react to users changing permissions directly on GitHub|
 |As a developer, I want to securely manage authentication tokens|
 |As a developer, I want a logo to make the app recognizable to users at a glance|
