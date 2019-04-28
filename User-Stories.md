@@ -1,3 +1,6 @@
+The following is a set of initial user stories.  These stories are the starting point for creating Issues detailing actionable tasks for development.
+
+
 ## User Types
 | User Type | Description |
 |--|--|
