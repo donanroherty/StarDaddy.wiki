@@ -1,6 +1,4 @@
-## User Types
-
-|  |  |
+| User Type | Description |
 |--|--|
 | **User** | Any user, authenticated or not |
 | **Authorized User** | A user who has authorized the app with their GitHub account and has unrestricted functionality available |
