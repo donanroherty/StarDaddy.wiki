@@ -14,6 +14,8 @@
 |As a user, I want a clean and intuitive interface, so I can easily understand how to use the app|
 |As a user, I want the interface to resemble existing standards and workflows, so I can carry over knowledge from other software I use|
 |As a user, I want to list starred repositories on an account|
+||
+|**Searching**|
 |As a user, I want to filter repos by search term|
 |As a user, I want to filter repos by predefined search terms|
 |As a user, I want to create reusable search terms (tags)|
@@ -38,11 +40,12 @@
 |As a user, I want to control what data is gathered by the developer and why it is gathered|
 |As a user, I want to limit what data is gathered by the developer|
 |As a user, I want feedback on my repo tag maintenance, so I can better configure tags to work with my repos|
+||
+|**Interface**|
 |As a user, I want the app to integrate with GitHub's existing UI, so I can manage my stars without changing context|
 |As a user, I want to change the layout of my search results, so I can optimize how I scan through search results|
 |As a user, I want to change the sorting order of search results, so I can sort results according to my needs|
 |As a user, I want feedback when the app is working asynchronously, so I know the app has not crashed when it's busy|
-|As a user, I want to learn more about the developer and the project|
 ||
 |**Authentication**|
 |As an authenticated user, I want to know what permissions are need and why, so I can feel safe allowing access to my account|
@@ -52,12 +55,13 @@
 |As an authenticated user, I want to quickly un-star repos, so I can remove repos I am no longer interested in|
 ||
 |**Feedback**|
+|As a user, I want to learn more about the developer and the project|
 |As a user, I want to report bugs to the developer|
 |As a user, I want to make feature requests for the developer|
 |As a user, I want to rate the app, so other users know that I like/dislike it|
 |As a user, I want to support development of the project monetarily|
 ||
-|**Developer**|
+|**Developer and support**|
 |As a developer, I want to gracefully handle changes in user permissions outside the application, so I can react to users changing permissions directly on GitHub|
 |As a developer, I want to securely manage authentication tokens|
 |As a developer, I want a logo to make the app recognizable to users at a glance|
