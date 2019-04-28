@@ -108,27 +108,7 @@ A user who has authorized the app with their GitHub account and has unrestricted
 User task flows are detailed in the appendix
 
 ## User Stories
-The following user stories have been considered and are detailed in the appendix
-* As a user I want a stable and bug free app experience
-* As a user, I want to easily access my starred repositories
-* As a new user, I want to start using the app without authenticating, so I can decide if the app is useful to me
-* As a GitHub user, I want to securely manage access to my account
-* As a user, I want to confirm that I am authenticated for the correct GitHub account
-* As a user, I want to quickly jump to my GitHub profile
-* As a user, I want to browse starred repos      
-* As a user, I want to add custom tags to repos
-* As a user, I want to list and reuse previously created tags
-* As a user, I want to edit existing tags
-* As a user, I want some sensible default tags when I first start using the app
-* As a user, I want to filter repos by search term
-* As a user, I want to filter my repos by tag
-* As a user, I want flexible result filtering, so my search terms do not need to be perfect
-* As a user, I want feedback on my repo tag maintenance so I can better configure tags to work with my repos
-* As a user, I want to speed up the time it takes to tag my repos
-* As a user, I want to backup/restore my app settings
-* As a user, I want to know about updates to the app
-* As a user, I want to give feedback to developers
-
+User stories can be found on their own wiki page [here](https://github.com/donanroherty/Laniakea/wiki/User-Stories)
 
 ## Components
 **App** is primary container view.  App is split into 3 primary views; AppBar, SearchPanel and Result Panel.
