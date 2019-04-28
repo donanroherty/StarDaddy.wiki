@@ -19,6 +19,8 @@
 
 Laniakea is an application for categorization and re-discovery of starred GitHub repositories.  It aims to improve on GitHubs existing starred repository system by allowing users to tag repos with labels that make sense to them and the use these labels to filter their stars down to that one perfect repo when they need it.
 
+Laniakea will be built primarily as a browser extension for Chromium based browsers.
+
 ## Who is it for?
 Laniakea is for active GitHub users with a large number of starred repositories and are frustrated by the lack of organizational tools provided in the standard GitHub interface.  Laniakea can be used by developers with a Basic or Pro account.
 
