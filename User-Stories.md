@@ -1,10 +1,13 @@
+# User Stories
+
+## User Types
 | User Type | Description |
 |--|--|
 | **User** | Any user, authenticated or not |
 | **Authenticated User** | A user who has authorized the app with their GitHub account and has unrestricted functionality available |
 | **Developer** | The application developer |
 
-
+## Stories
 | |
 |--|
 |**General**|
