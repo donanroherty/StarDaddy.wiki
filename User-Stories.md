@@ -8,7 +8,6 @@
 | |
 |--|
 |**General**|
-|As a user, I want a stable and bug free app experience|
 |As a user, I want a simple on-boarding tutorial, so I can learn the apps primary functions quickly|
 |As a user, I want a clean and intuitive interface, so I can easily understand how to use the app|
 |As a user, I want the interface to resemble existing standards and workflows, so I can carry over knowledge from other software I use|
@@ -64,3 +63,4 @@
 |As a developer, I want to gracefully handle changes in user permissions outside the application, so I can react to users changing permissions directly on GitHub|
 |As a developer, I want to securely manage authentication tokens|
 |As a developer, I want a logo to make the app recognizable to users at a glance|
+|As a developer, I want a stable and bug free app experience|
