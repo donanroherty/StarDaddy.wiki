@@ -14,9 +14,8 @@
 |As a user, I want the interface to resemble existing standards and workflows, so I can carry over knowledge from other software I use|
 |As a user, I want to list starred repositories on an account|
 ||
-|**Searching**|
+|**Searching and tagging**|
 |As a user, I want to filter repos by search term|
-|As a user, I want to filter repos by predefined search terms|
 |As a user, I want to create reusable search terms (tags)|
 |As a user, I want to add specific tags to repos, so I can find them later when I need them|
 |As a user, I want to remove tags from repos|
