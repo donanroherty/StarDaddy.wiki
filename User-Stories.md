@@ -1,11 +1,14 @@
 ## User Types
  **User**
+
 Any user, authenticated or not
 
 **Authorized User**
+
 A user who has authorized the app with their GitHub account and has unrestricted functionality available.
 
 **Developer**
+
 The application developer
 
 ## General
