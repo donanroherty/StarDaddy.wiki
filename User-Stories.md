@@ -51,7 +51,7 @@
 |As an authenticated user, I want to know what permissions are need and why, so I can feel safe allowing access to my account|
 |As an authenticated user, I want to select what permissions I want to give, so I can limit access to my account|
 |As an authenticated user, I want to sync my settings with another instance of the app, so I can keep my settings across multiple computers|
-|As an authenticated user I want to include private repos in my search results|
+|As an authenticated user, I want to include private repos in my search results|
 |As an authenticated user, I want to quickly un-star repos, so I can remove repos I am no longer interested in|
 
 ### Feedback
