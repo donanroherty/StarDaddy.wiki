@@ -189,7 +189,9 @@ Laniakea uses OAuth2 for authentication with GitHub.  OAuth2 allows the app to r
 Laniakea utilizes the following permissions:
 
 **Gist - optional**
+
 Gist access allows users to save Laniakea settings to a gist, enabling users to backup and sync their Laniakea settings
 
 **Repo - optional**
+
 Full repo access allows users to include their own private repos in  search results 
