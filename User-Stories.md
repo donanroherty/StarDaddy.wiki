@@ -4,9 +4,9 @@
 | **Authenticated User** | A user who has authorized the app with their GitHub account and has unrestricted functionality available |
 | **Developer** | The application developer |
 
-### General
 
-|  |
+
+| General |
 |--|
 |As a user, I want a stable and bug free app experience|
 |As a user, I want a simple on-boarding tutorial, so I can learn the apps primary functions quickly|
@@ -43,8 +43,8 @@
 |As a user, I want feedback when the app is working asynchronously, so I know the app has not crashed when it's busy|
 |As a user, I want to learn more about the developer and the project|
 
-### Authentication
-|  |
+
+| Authentication |
 |--|
 |As an authenticated user, I want to know what permissions are need and why, so I can feel safe allowing access to my account|
 |As an authenticated user, I want to select what permissions I want to give, so I can limit access to my account|
@@ -52,16 +52,16 @@
 |As an authenticated user, I want to include private repos in my search results|
 |As an authenticated user, I want to quickly un-star repos, so I can remove repos I am no longer interested in|
 
-### Feedback
-|  |
+
+| Feedback |
 |--|
 |As a user, I want to report bugs to the developer|
 |As a user, I want to make feature requests for the developer|
 |As a user, I want to rate the app, so other users know that I like/dislike it|
 |As a user, I want to support development of the project monetarily|
 
-### Developer
-|  |
+
+| Developer |
 |--|
 |As a developer, I want to gracefully handle changes in user permissions outside the application, so I can react to users changing permissions directly on GitHub|
 |As a developer, I want to securely manage authentication tokens|
