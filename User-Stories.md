@@ -43,7 +43,7 @@
 |As a user, I want feedback when the app is working asynchronously, so I know the app has not crashed when it's busy|
 |As a user, I want to learn more about the developer and the project|
 
-### Authenticated Stories
+### Authentication
 |  |
 |--|
 |As an authenticated user, I want to know what permissions are need and why, so I can feel safe allowing access to my account|
