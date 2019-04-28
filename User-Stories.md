@@ -60,3 +60,4 @@
 |**Developer**|
 |As a developer, I want to gracefully handle changes in user permissions outside the application, so I can react to users changing permissions directly on GitHub|
 |As a developer, I want to securely manage authentication tokens|
+|As a developer, I want a logo to make the app recognizable to users at a glance|
