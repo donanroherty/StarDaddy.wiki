@@ -7,6 +7,16 @@
 
 ## User
 
+|  |
+|--|
+| As a user, I want a stable and bug free app experience |  
+| As a user, I want a simple on-boarding tutorial, so I can learn the apps primary functions quickly |
+| As a user, I want a clean and intuitive interface, so I can easily understand how to use the app |
+|  |
+|  |
+|  |
+
+
 -   As a user, I want a stable and bug free app experience
 -   As a user, I want a simple on-boarding tutorial, so I can learn the apps primary functions quickly
 -   As a user, I want a clean and intuitive interface, so I can easily understand how to use the app
