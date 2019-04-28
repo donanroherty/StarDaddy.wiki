@@ -22,8 +22,6 @@
 |As a user, I want the app to suggest useful tags, to speed up the tagging process|
 |As a user, I want to quickly add tags to my search criteria|
 |As a user, I want to edit existing tags, so I can refine my search terms as I learn best practices|
-|As a user, I want to rename tags|
-|As a user, I want to delete tags|
 |As a user, I want to change tag colors|
 |As a user, I want my edits to propagate to all previously tagged repos|
 |As a user, I want icons on my tags, so I can identify them quickly|
