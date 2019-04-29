@@ -22,7 +22,6 @@ The following is a set of initial user stories.  These stories are the starting 
 |As a user, I want my settings to persist, so that my settings persist between sessions|
 |As a user, I want a list of starred repos in an account, so I can browse my repos|
 |As a user, I want to view additional information on the repo panel, so I can be better informed without having to go to GitHub|
-|As a user, I want feedback when the app is working asynchronously, so I know the app has not crashed when it's busy|
 |As a user, I want to filter repos using multiple search terms|
 |As a user, I want to use tags as reusable search terms|
 |As a user, I want to add specific tags to repos, so I can find them later when I need them|
