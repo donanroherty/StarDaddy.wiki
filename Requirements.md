@@ -8,11 +8,10 @@
 6. [Stakeholder Requirements](https://github.com/donanroherty/Laniakea/wiki/Requirements#stakeholder-requirements)
 7. [Success Criteria](https://github.com/donanroherty/Laniakea/wiki/Requirements#success-criteria)
 8. [Minimum Viable Product](https://github.com/donanroherty/Laniakea/wiki/Requirements#minimum-viable-product)
-9. [User Types](https://github.com/donanroherty/Laniakea/wiki/Requirements#user-types) 
-11. [User Stories](https://github.com/donanroherty/Laniakea/wiki/Requirements#user-stories)
-12. [Components](https://github.com/donanroherty/Laniakea/wiki/Requirements#components)
-13. [Mockups](https://github.com/donanroherty/Laniakea/wiki/Requirements#mockups)
-14. [Tech Stack](https://github.com/donanroherty/Laniakea/wiki/Requirements#tech-stack)
+9. [User Stories](https://github.com/donanroherty/Laniakea/wiki/Requirements#user-stories)
+10. [Components](https://github.com/donanroherty/Laniakea/wiki/Requirements#components)
+11. [Mockups](https://github.com/donanroherty/Laniakea/wiki/Requirements#mockups)
+12. [Tech Stack](https://github.com/donanroherty/Laniakea/wiki/Requirements#tech-stack)
 
 ## Overview
 “All your stars in one place”
@@ -96,13 +95,6 @@ Presenting a trustworthy stance is important for an app which requests access to
 * Allow user to opt out of any other information collected
 * Make collected information anonymous
 * Carefully vet third party libraries used in development
-
-## User Types
- **Unauthorized User**
-A user who has not authorized the app with GitHub and thus has limited functionality.
-
-**Authorized User**
-A user who has authorized the app with their GitHub account and has unrestricted functionality available.
 
 ## User Stories
 User stories can be found on their own wiki page [here](https://github.com/donanroherty/Laniakea/wiki/User-Stories)
