@@ -162,11 +162,11 @@ Laniakea should be visually appealing, giving a sense of competence at a single 
 | ------------- | ------------- |
 | **Platforms**  | Chromium browsers (Chrome, Firefox) |
 | **Distribution** | Firefox AddOns, Chrome Web Store |
-| **Languages** | JavaScript, HTML, Scss |
-| **Libraries** | ReactJS, Jest, react-testing-library |
+| **Languages** | JavaScript, HTML |
+| **Libraries** | ReactJS, Jest, react-testing-library, styled-components |
 | **Remote APIs** | GitHub API |
 | **Source control** | GitHub |
-| **Project Management** | GitHub Projects |
+| **Project Management** | ZenHub boards on Github, GitHub Issues |
 | **Documentation** | GitHub Wiki |
 | **Community Engagement** | GitHub Issues, Store user review pages |
 
