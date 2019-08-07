@@ -1,4 +1,7 @@
-# Laniakea Requirements
+# Star Daddy Requirements
+
+_Previously named Laniakea_
+
 
 1. [Overview](https://github.com/donanroherty/Laniakea/wiki/Requirements#overview)
 2. [Who is it for?](https://github.com/donanroherty/Laniakea/wiki/Requirements#who-is-it-for)
