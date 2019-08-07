@@ -1,4 +1,4 @@
-This page contains the latest design for Laniakeas primary components.
+This page contains the latest design for Star Daddy primary components.
 AdobeXD design file can be downloaded from OneDrive [**here**](https://1drv.ms/u/s!Arcuy-4Tl1Q4laUjFtirvPZLcqeYHg).
 
 **Logo**
